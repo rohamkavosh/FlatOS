@@ -1,5 +1,5 @@
 FlatOS:
-unofficial android for flat version of s6
+unofficial android for flat version of S6 Flat.
 Flat OS 6.16:
 A custom Android 16 ROM project for the Samsung Galaxy S6 (SM-G920F).
 
