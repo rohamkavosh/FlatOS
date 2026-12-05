@@ -22,4 +22,7 @@ Always verify device compatibility before flashing.
 👨‍💻 Developer(s):
 Created by RohamXI with the help of Franbodge.
 
+Download:
+https://github.com/rohamkavosh/FlatOS/releases/tag/6.16.1
+
 Flat OS — A custom Android experience for the Galaxy S6 Flat.
