@@ -1,4 +1,4 @@
-# FlatOS
+FlatOS
 unofficial android for flat version of s6
 Flat OS 6
 A custom Android ROM project for the Samsung Galaxy S6 (SM-G920F).
@@ -22,7 +22,7 @@ Flashing a custom ROM can erase your data, cause boot problems, and permanently 
 
 Always verify device compatibility before flashing.
 
-👨‍💻 Developer
+👨‍💻 Developer:
 Created by RohamXI with the help of Franbodge.
 
 Flat OS — A custom Android experience for the Galaxy S6.
