@@ -22,6 +22,8 @@ Always verify device compatibility before flashing.
 👨‍💻 Developer(s):
 Created by RohamXI with the help of Franbodge.
 
+💬 Telegram server:https://t.me/+Mf4nMQCx42cxMjk1
+
 Download:
 https://github.com/rohamkavosh/FlatOS/releases
 
